@@ -1,0 +1,34 @@
+﻿<Window x:Class="FilmStudioPracticApp.Views.TicketDetailsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Билет" Height="375" Width="400"
+        MinHeight="375" MinWidth="400"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+    <Border BorderBrush="#333333" BorderThickness="2" Margin="15" Background="White">
+        <Border Margin="2" BorderBrush="#CCCCCC" BorderThickness="1" CornerRadius="3">
+            <StackPanel Margin="20">
+                <Border BorderBrush="#CCCCCC" BorderThickness="0,0,0,1" Padding="0,0,0,10" Margin="0,0,0,10">
+                    <StackPanel HorizontalAlignment="Center">
+                        <TextBlock Text="НОМЕР БИЛЕТА" FontSize="12" Foreground="Gray" HorizontalAlignment="Center"/>
+                        <TextBlock x:Name="txtTicketNumber" FontSize="28" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,5,0,0"/>
+                    </StackPanel>
+                </Border>
+
+                <StackPanel>
+                    <TextBlock Text="Фильм:" FontWeight="Bold" Margin="0,0,0,3"/>
+                    <TextBlock x:Name="txtFilm" TextWrapping="Wrap" Margin="10,0,0,10"/>
+
+                    <TextBlock Text="Сеанс:" FontWeight="Bold" Margin="0,0,0,3"/>
+                    <TextBlock x:Name="txtSession" TextWrapping="Wrap" Margin="10,0,0,10"/>
+
+                    <TextBlock Text="Номер зала:" FontWeight="Bold" Margin="0,0,0,3"/>
+                    <TextBlock x:Name="txtHallNumber" TextWrapping="Wrap" Margin="10,0,0,10"/>
+
+                    <TextBlock Text="Стоимость билета:" FontWeight="Bold" Margin="0,0,0,3"/>
+                    <TextBlock x:Name="txtPrice" TextWrapping="Wrap" Margin="10,0,0,0"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+    </Border>
+</Window>
